@@ -7,7 +7,7 @@ import (
 )
 
 func IndexServer(w http.ResponseWriter, r *http.Request) {
-	fmt.Fprint(w, "Automate all the things!")
+	fmt.Fprint(w, "Automate all the things! v.2")
 }
 
 func main() {
